@@ -1,0 +1,22 @@
+{
+  "experiment": "experiment_e",
+  "description": "Late Layers (18-35)",
+  "target_modules": "All 7 projections across layers 18-35",
+  "trainable_parameters": 13,
+  "seeds_evaluated": [
+    42,
+    43
+  ],
+  "validation": {
+    "lenient_accuracy": "87.2% \u00b1 0.09%",
+    "strict_accuracy": "17.48% \u00b1 0.1%",
+    "seed_42": 87.3,
+    "seed_43": 87.11
+  },
+  "test": {
+    "lenient_accuracy": "83.63% \u00b1 0.18%",
+    "strict_accuracy": "14.61% \u00b1 0.11%",
+    "seed_42": 83.82,
+    "seed_43": 83.45
+  }
+}

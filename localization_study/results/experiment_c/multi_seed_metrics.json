@@ -1,0 +1,22 @@
+{
+  "experiment": "experiment_c",
+  "description": "MLP Only (gate, up, down)",
+  "target_modules": "gate_proj, up_proj, down_proj (all 36 layers)",
+  "trainable_parameters": 13,
+  "seeds_evaluated": [
+    42,
+    43
+  ],
+  "validation": {
+    "lenient_accuracy": "88.41% \u00b1 0.13%",
+    "strict_accuracy": "12.7% \u00b1 0.2%",
+    "seed_42": 88.54,
+    "seed_43": 88.28
+  },
+  "test": {
+    "lenient_accuracy": "83.08% \u00b1 0.17%",
+    "strict_accuracy": "13.22% \u00b1 0.12%",
+    "seed_42": 83.25,
+    "seed_43": 82.9
+  }
+}

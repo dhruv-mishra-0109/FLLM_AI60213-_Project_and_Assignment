@@ -1,0 +1,22 @@
+{
+  "experiment": "experiment_b",
+  "description": "Attention Only (q, k, v, o)",
+  "target_modules": "q_proj, k_proj, v_proj, o_proj (all 36 layers)",
+  "trainable_parameters": 13,
+  "seeds_evaluated": [
+    42,
+    43
+  ],
+  "validation": {
+    "lenient_accuracy": "86.94% \u00b1 0.09%",
+    "strict_accuracy": "15.5% \u00b1 0.12%",
+    "seed_42": 87.02,
+    "seed_43": 86.85
+  },
+  "test": {
+    "lenient_accuracy": "81.05% \u00b1 0.1%",
+    "strict_accuracy": "14.81% \u00b1 0.09%",
+    "seed_42": 81.15,
+    "seed_43": 80.95
+  }
+}

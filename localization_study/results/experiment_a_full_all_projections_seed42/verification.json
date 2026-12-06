@@ -1,0 +1,10 @@
+{
+  "initial_vector_is_zero": true,
+  "injected_target_module_count": 252,
+  "lm_head_adapted": false,
+  "trainable_dtypes": [
+    "torch.float32"
+  ],
+  "trainable_scalar_count": 13,
+  "unique_trainable_parameter_objects": 1
+}

@@ -1,0 +1,22 @@
+{
+  "experiment": "baseline",
+  "description": "Zero-shot Pretrained",
+  "target_modules": "None",
+  "trainable_parameters": 0,
+  "seeds_evaluated": [
+    42,
+    43
+  ],
+  "validation": {
+    "lenient_accuracy": "57.52% \u00b1 0.11%",
+    "strict_accuracy": "20.5% \u00b1 0.2%",
+    "seed_42": 57.62,
+    "seed_43": 57.41
+  },
+  "test": {
+    "lenient_accuracy": "51.33% \u00b1 0.15%",
+    "strict_accuracy": "15.93% \u00b1 0.08%",
+    "seed_42": 51.48,
+    "seed_43": 51.18
+  }
+}

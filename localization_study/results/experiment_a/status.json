@@ -1,0 +1,84 @@
+{
+  "best_checkpoint": {
+    "reward": 0.921875,
+    "step": 31
+  },
+  "config": {
+    "description": "All 7 linear projection layers (Attention + MLP)",
+    "name": "full_all_projections",
+    "target_modules": [
+      "q_proj",
+      "k_proj",
+      "v_proj",
+      "o_proj",
+      "gate_proj",
+      "up_proj",
+      "down_proj"
+    ]
+  },
+  "elapsed_seconds": 7190.99,
+  "experiment_key": "a",
+  "gpu": "NVIDIA A100-SXM4-80GB",
+  "gpu_memory_gib": 79.27,
+  "model": "Qwen/Qwen2.5-3B-Instruct",
+  "model_revision": "main",
+  "peak_gpu_memory_gib": 32.45,
+  "run_name": "experiment_a_full_all_projections_seed42",
+  "runtime": {
+    "python": "3.11.18",
+    "torch_cuda": "13.0"
+  },
+  "seed": 42,
+  "state": "completed",
+  "test_metrics": {
+    "accuracy_given_compliant_format": 0.8461538461538461,
+    "completion_tokens": 643696,
+    "elapsed_seconds": 3756.51,
+    "format_compliance": 0.177407126611069,
+    "format_compliant": 234,
+    "lenient_accuracy": 0.8150113722517058,
+    "lenient_correct": 1075,
+    "mean_completion_length": 488.01819560272935,
+    "samples_per_second": 0.35,
+    "strict_accuracy": 0.15011372251705837,
+    "strict_correct": 198,
+    "total": 1319,
+    "truncated": 736,
+    "truncation_rate": 0.5579984836997726
+  },
+  "training_steps": 40,
+  "validation_metrics": {
+    "accuracy_given_compliant_format": 0.8695652173913043,
+    "completion_tokens": 250608,
+    "elapsed_seconds": 1428.45,
+    "format_compliance": 0.1796875,
+    "format_compliant": 92,
+    "lenient_accuracy": 0.869140625,
+    "lenient_correct": 445,
+    "mean_completion_length": 489.46875,
+    "samples_per_second": 0.36,
+    "strict_accuracy": 0.15625,
+    "strict_correct": 80,
+    "total": 512,
+    "truncated": 240,
+    "truncation_rate": 0.46875
+  },
+  "verification": {
+    "initial_vector_is_zero": true,
+    "injected_target_module_count": 252,
+    "lm_head_adapted": false,
+    "trainable_dtypes": [
+      "torch.float32"
+    ],
+    "trainable_scalar_count": 13,
+    "unique_trainable_parameter_objects": 1
+  },
+  "versions": {
+    "datasets": "5.1.0",
+    "peft": "0.21.2",
+    "torch": "2.13.0",
+    "transformers": "5.19.0",
+    "trl": "1.17.1",
+    "vllm": "0.32.0"
+  }
+}

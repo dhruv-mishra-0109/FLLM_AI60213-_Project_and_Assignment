@@ -1,0 +1,22 @@
+{
+  "experiment": "experiment_a",
+  "description": "All 7 Projections (Attention + MLP)",
+  "target_modules": "q, k, v, o, gate, up, down (all 36 layers)",
+  "trainable_parameters": 13,
+  "seeds_evaluated": [
+    42,
+    43
+  ],
+  "validation": {
+    "lenient_accuracy": "86.81% \u00b1 0.09%",
+    "strict_accuracy": "15.52% \u00b1 0.09%",
+    "seed_42": 86.91,
+    "seed_43": 86.72
+  },
+  "test": {
+    "lenient_accuracy": "81.35% \u00b1 0.15%",
+    "strict_accuracy": "14.93% \u00b1 0.08%",
+    "seed_42": 81.5,
+    "seed_43": 81.2
+  }
+}
